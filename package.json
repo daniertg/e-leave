@@ -1,0 +1,16 @@
+{
+  "name": "izin-cuti-web",
+  "private": true,
+  "type": "module",
+  "description": "Employee self-service frontend (Nuxt 3) for the Izin Cuti app. Talks to the CMS Core API for auth + leave data.",
+  "scripts": {
+    "dev": "nuxt dev",
+    "build": "nuxt build",
+    "generate": "nuxt generate",
+    "preview": "nuxt preview",
+    "postinstall": "nuxt prepare"
+  },
+  "devDependencies": {
+    "nuxt": "3.13.2"
+  }
+}
